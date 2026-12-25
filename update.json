@@ -1,1 +1,11 @@
-{"announcement_bn":"","announcement_en":"","apk_url":"https://github.com/procontent63-hub/accessible-tg/releases/download/v3.4/AccessibleTG-v3.4-fork.apk","force_update":false,"latest_version":"3.4","latest_version_code":34009,"message_bn":"Accessible TG-এর নতুন version এসেছে।","message_en":"Accessible TG 3.3 is available. Announcement order is now easier to control, and About is complete.","minimum_version_code":31009}
+{
+  "announcement_bn": "",
+  "announcement_en": "",
+  "apk_url": "https://github.com/procontent63-hub/accessible-tg/releases/download/v3.4/AccessibleTG-v3.4-fork.apk",
+  "force_update": false,
+  "latest_version": "3.4",
+  "latest_version_code": 34009,
+  "message_bn": "Accessible TG 3.4 এখন উপলব্ধ। ঘোষণার ক্রম এখন নিয়ন্ত্রণ করা সহজ, এবং About সম্পূর্ণ।",
+  "message_en": "Accessible TG 3.4 is available. Updates now download inside the app, settings clicks are fixed, and voice quality is higher.",
+  "minimum_version_code": 31009
+}
