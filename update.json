@@ -1,11 +1,11 @@
 {
   "announcement_bn": "",
   "announcement_en": "",
-  "apk_url": "https://github.com/procontent63-hub/accessible-tg/releases/download/v5.7/TeleFluent-v5.7.apk",
+  "apk_url": "https://github.com/procontent63-hub/accessible-tg/releases/download/v5.9/TeleFluent-v5.9-59008.apk",
   "force_update": false,
-  "latest_version": "5.7",
-  "latest_version_code": 57009,
+  "latest_version": "5.9",
+  "latest_version_code": 59008,
   "message_bn": "",
-  "message_en": "TeleFluent 5.7 is available. Character and word reading problem with TalkBack fixed.",
+  "message_en": "TeleFluent 5.9 is available. Tab and chat announcements improved, Pin and Mark as read moved out of More options, and background notification and TalkBack line reading problems fixed.",
   "minimum_version_code": 47009
 }
