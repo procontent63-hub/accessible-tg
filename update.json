@@ -1,11 +1,11 @@
 {
   "announcement_bn": "",
   "announcement_en": "",
-  "apk_url": "https://github.com/procontent63-hub/accessible-tg/releases/download/v5.9-59009/TeleFluent-v5.9-59009.apk",
+  "apk_url": "https://github.com/procontent63-hub/accessible-tg/releases/download/v6.0/TeleFluent-v6.0-60001.apk",
   "force_update": false,
-  "latest_version": "5.9",
-  "latest_version_code": 59009,
+  "latest_version": "6.0",
+  "latest_version_code": 60001,
   "message_bn": "",
-  "message_en": "TeleFluent 5.9 is available. Attached photos and other items are now labeled, with minor improvements.",
+  "message_en": "TeleFluent 6.0 is available. Default folder selection added. Hide comment and share buttons option added. Download and upload percentage announcement added.",
   "minimum_version_code": 47009
 }
